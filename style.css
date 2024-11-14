@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f3f4f6;
+    font-family: 'Roboto', sans-serif;
+}
+
+nav {
+    background-color: white;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img,
+.company-logo img {
+    width: 100%;
+    height: 120px;
+}
+
+@media (max-width:768px) {
+    .logo img {
+        display: none;
+    }
+}
+
+.projects {
+    margin: 0.5rem 0;
+    padding: 1rem 1rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.project {
+    margin: 2rem 2rem;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+
+
+@media (max-width: 768px) {
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .projects p {
+        font-size: smaller;
+    }
+
+    .project .links a {
+        font-size: 0.1rem;
+        margin-right: 0.3rem;
+    }
+}
+
+.project img {
+    width: 100%;
+    height: 55%;
+}
+
+.project p {
+    color: #666;
+    font-size: medium;
+    word-spacing: 0.1rem;
+}
+
+.project .links a {
+    font-size: 1.2rem;
+    margin-right: 0.3rem;
+}
+
+.project .links a:hover {
+    color: black;
+}
+
+
+@media (max-width: 768px) {
+    .projects p {
+        font-size: smaller;
+    }
+
+    .project .links a {
+        font-size: 1rem;
+        margin-right: 0.3rem;
+    }
+
+    .project img {
+        width: 100%;
+        height: 46%;
+    }
+}
+
+.project:hover {
+    transform: scale(1.05);
+}
