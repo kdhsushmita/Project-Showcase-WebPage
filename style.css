@@ -1,12 +1,24 @@
+:root {
+    /* Colors */
+    --primary-bg-color: #f3f4f6;
+    --nav-bg-color: white;
+    --card-bg-color: white;
+    --text-color: #666;
+    --link-hover-color: black;
+
+    --box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
 body {
     margin: 0;
     padding: 0;
-    background-color: #f3f4f6;
+    background-color: var(--primary-bg-color);
     font-family: 'Roboto', sans-serif;
 }
 
 nav {
-    background-color: white;
+    background-color: var(--nav-bg-color);
 }
 
 .container {
@@ -36,11 +48,14 @@ nav {
 
 .project {
     margin: 2rem 2rem;
-    background-color: white;
+    background-color: var(--card-bg-color);
     padding: 2rem;
     border-radius: 0.5rem;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--box-shadow);
+    /* (Horizontal offset) (Vertical offset)  (Blur radius) */
+    /* Red, Green, Blue, and Alpha */
     box-sizing: border-box;
+    /* ensures padding and borders are included within the element's total width and height, */
 }
 
 
@@ -65,8 +80,9 @@ nav {
     height: 55%;
 }
 
+
 .project p {
-    color: #666;
+    color: var(--text-color);
     font-size: medium;
     word-spacing: 0.1rem;
 }
@@ -77,7 +93,7 @@ nav {
 }
 
 .project .links a:hover {
-    color: black;
+    color: var(--link-hover-color);
 }
 
 
