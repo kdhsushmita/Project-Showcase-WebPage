@@ -1,118 +1,94 @@
 :root {
-    /* Colors */
-    --primary-bg-color: #f3f4f6;
-    --nav-bg-color: white;
-    --card-bg-color: white;
-    --text-color: #666;
-    --link-hover-color: black;
+  --primary-bg-color: #f5f8fd;
+  --nav-bg-color: white;
+  --card-bg-color: white;
+  --text-color: #666;
+  --link-hover-color: black;
 
-    --box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  --box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-
 body {
-    margin: 0;
-    padding: 0;
-    background-color: var(--primary-bg-color);
-    font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--primary-bg-color);
+  font-family: "Roboto", sans-serif;
 }
 
 nav {
-    background-color: var(--nav-bg-color);
+  background-color: var(--nav-bg-color);
+  border-bottom: 2px solid #e0e1e2;
 }
 
 .container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 70px;
 }
 
 .logo img,
 .company-logo img {
-    width: 100%;
-    height: 120px;
-}
-
-@media (max-width:768px) {
-    .logo img {
-        display: none;
-    }
+  width: 100%;
+  height: 95px;
 }
 
 .projects {
-    margin: 0.5rem 0;
-    padding: 1rem 1rem;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+  padding: 3rem 4.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .project {
-    margin: 2rem 2rem;
-    background-color: var(--card-bg-color);
-    padding: 2rem;
-    border-radius: 0.5rem;
-    box-shadow: var(--box-shadow);
-    /* (Horizontal offset) (Vertical offset)  (Blur radius) */
-    /* Red, Green, Blue, and Alpha */
-    box-sizing: border-box;
-    /* ensures padding and borders are included within the element's total width and height, */
+  margin: 1.6rem 1rem;
+  background-color: var(--card-bg-color);
+  border-radius: 0.5rem;
+  box-shadow: var(--box-shadow);
+  transition: box-shadow 0.3s ease;
 }
 
+.text-content {
+  text-transform: capitalize;
+  padding: 1rem 2rem;
+}
 
+.text-content p {
+  margin-top: 1rem;
+  color: #64748b;
+  line-height: 1.75;
+  font-size: medium;
+  word-spacing: 0.1rem;
+}
 
-@media (max-width: 768px) {
-    .projects {
-        grid-template-columns: 1fr;
-    }
-
-    .projects p {
-        font-size: smaller;
-    }
-
-    .project .links a {
-        font-size: 0.1rem;
-        margin-right: 0.3rem;
-    }
+.text-content h2 {
+  letter-spacing: 0.05em;
+  font-size: 1.4rem;
+  font-weight: 500;
 }
 
 .project img {
-    width: 100%;
-    height: 55%;
+  width: 100%;
+  height: 18rem;
+  border-radius: 0.2rem;
 }
 
-
-.project p {
-    color: var(--text-color);
-    font-size: medium;
-    word-spacing: 0.1rem;
+.project .links {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
 }
 
 .project .links a {
-    font-size: 1.2rem;
-    margin-right: 0.3rem;
+  font-size: 1.4rem;
+  margin-right: 0.3rem;
+  color: #94a3b8;
+  transition: color 0.3s ease;
 }
 
 .project .links a:hover {
-    color: var(--link-hover-color);
-}
-
-
-@media (max-width: 768px) {
-    .projects p {
-        font-size: smaller;
-    }
-
-    .project .links a {
-        font-size: 1rem;
-        margin-right: 0.3rem;
-    }
-
-    .project img {
-        width: 100%;
-        height: 46%;
-    }
+  color: var(--link-hover-color);
 }
 
 .project:hover {
-    transform: scale(1.05);
+  transform: scale(1.05);
 }
