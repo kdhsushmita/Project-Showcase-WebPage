@@ -34,7 +34,7 @@ nav {
 }
 
 .projects {
-  padding: 3rem 4.5rem;
+  padding: 50px 80px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 }
@@ -56,7 +56,7 @@ nav {
   margin-top: 1rem;
   color: #64748b;
   line-height: 1.75;
-  font-size: medium;
+  font-size: 17px;
   word-spacing: 0.1rem;
 }
 
@@ -91,4 +91,61 @@ nav {
 
 .project:hover {
   transform: scale(1.05);
+}
+
+@media screen and (max-width: 1128px) {
+  .projects {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project img {
+    height: 14rem;
+  }
+
+  .text-content p {
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo img {
+    display: none;
+  }
+
+  .projects {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+  }
+
+  .project img {
+    height: 13rem;
+  }
+
+  .text-content {
+    padding: 0.2rem 1.5rem;
+  }
+
+  .text-content p {
+    font-size: 14px;
+  }
+
+  .text-content h2 {
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+
+  .project .links {
+    margin-top: 5px;
+  }
+
+  .project .links a {
+    font-size: 1.2rem;
+    margin-right: 0.3rem;
+  }
 }
